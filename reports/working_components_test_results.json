@@ -1,0 +1,78 @@
+{
+  "timestamp": "2025-06-02T14:37:41.630185",
+  "components": {
+    "database": {
+      "status": "WORKING",
+      "features": [
+        "SQLite",
+        "FTS5",
+        "BM25 scoring"
+      ]
+    },
+    "rss_feed": {
+      "status": "WORKING",
+      "url": "https://www.darpa.mil/rss/opportunities.xml",
+      "entries_found": 10,
+      "sample_opportunities": [
+        {
+          "title": "Rads to Watts: Proposers Day",
+          "link": "https://www.darpa.mil/work-with-us/opportunities",
+          "published": "Wed, 28 May 2025 20:34:05 +0000"
+        },
+        {
+          "title": "RFI: Advanced Disease Outbreak Simulation Capabilities",
+          "link": "https://www.darpa.mil/work-with-us/opportunities",
+          "published": "Tue, 27 May 2025 18:37:46 +0000"
+        },
+        {
+          "title": "Rads to Watts",
+          "link": "https://www.darpa.mil/work-with-us/opportunities",
+          "published": "Wed, 21 May 2025 15:11:30 +0000"
+        },
+        {
+          "title": "SBIR: Turbulent Boundary Layer Drag Reduction via Surface Actuators",
+          "link": "https://www.darpa.mil/work-with-us/opportunities",
+          "published": "Wed, 07 May 2025 12:58:58 +0000"
+        },
+        {
+          "title": "SBIR: Inertially Scaled Aircraft (ISaAc)",
+          "link": "https://www.darpa.mil/work-with-us/opportunities",
+          "published": "Wed, 07 May 2025 12:53:32 +0000"
+        }
+      ]
+    },
+    "website_access": {
+      "status": "PARTIAL",
+      "pages": [
+        {
+          "name": "Main site",
+          "url": "https://www.darpa.mil/",
+          "status": 200,
+          "accessible": true
+        },
+        {
+          "name": "Opportunities",
+          "url": "https://www.darpa.mil/work-with-us/opportunities",
+          "status": 200,
+          "accessible": true
+        },
+        {
+          "name": "Programs",
+          "url": "https://www.darpa.mil/research/programs",
+          "status": 200,
+          "accessible": true
+        }
+      ]
+    },
+    "sam_gov_api": {
+      "status": "API_KEY_DISABLED",
+      "api_key_present": true,
+      "error": "The API key supplied has been disabled. Please submit with a valid API key."
+    },
+    "file_system": {
+      "status": "WORKING",
+      "shared_docs_accessible": true,
+      "shared_docs_files": 49
+    }
+  }
+}

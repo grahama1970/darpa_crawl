@@ -1,0 +1,2077 @@
+{
+  "created": 1749079869.7521102,
+  "duration": 20.087900161743164,
+  "exitcode": 1,
+  "root": "/home/graham/workspace/experiments/darpa_crawl",
+  "environment": {},
+  "summary": {
+    "failed": 22,
+    "passed": 17,
+    "skipped": 1,
+    "total": 40,
+    "collected": 40
+  },
+  "collectors": [
+    {
+      "nodeid": "",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests",
+          "type": "Package"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/cli",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py::TestCapabilityAnalyzerReal",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py::TestCapabilityAnalyzerReal::test_read_modules",
+          "type": "Coroutine",
+          "lineno": 33
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py::TestCapabilityAnalyzerReal::test_claude_analysis",
+          "type": "Coroutine",
+          "lineno": 68
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py::TestCapabilityAnalyzerReal::test_caching",
+          "type": "Coroutine",
+          "lineno": 115
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py::TestCapabilityAnalyzerReal::test_honeypot_invalid_module",
+          "type": "Coroutine",
+          "lineno": 156
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py::TestCapabilityAnalyzerReal",
+          "type": "Class"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/analysis",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_database_real.py::TestDatabaseReal",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_database_real.py::TestDatabaseReal::test_sqlite_fts5_creation",
+          "type": "Coroutine",
+          "lineno": 31
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_database_real.py::TestDatabaseReal::test_index_opportunities",
+          "type": "Coroutine",
+          "lineno": 70
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_database_real.py::TestDatabaseReal::test_bm25_search",
+          "type": "Coroutine",
+          "lineno": 118
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_database_real.py::TestDatabaseReal::test_honeypot_invalid_db",
+          "type": "Coroutine",
+          "lineno": 177
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_database_real.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_database_real.py::TestDatabaseReal",
+          "type": "Class"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_database_real.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/proposals",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal::test_scrape_projects",
+          "type": "Coroutine",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal::test_session_management",
+          "type": "Coroutine",
+          "lineno": 54
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal::test_parse_opportunity_data",
+          "type": "Coroutine",
+          "lineno": 79
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal::test_marker_integration_consideration",
+          "type": "Coroutine",
+          "lineno": 117
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal::test_honeypot_invalid_url",
+          "type": "Coroutine",
+          "lineno": 138
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal",
+          "type": "Class"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py::TestSAMGovReal",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py::TestSAMGovReal::test_api_authentication",
+          "type": "Coroutine",
+          "lineno": 32
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py::TestSAMGovReal::test_search_opportunities",
+          "type": "Coroutine",
+          "lineno": 62
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py::TestSAMGovReal::test_rate_limiting",
+          "type": "Coroutine",
+          "lineno": 90
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py::TestSAMGovReal::test_honeypot_invalid_key",
+          "type": "Coroutine",
+          "lineno": 119
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py::TestSAMGovReal",
+          "type": "Class"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/analysis",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/database",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/proposals",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers",
+          "type": "Package"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/mcp",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/darpa_crawl",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/cli",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/mcp",
+          "type": "Package"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/integration/real_tests",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/integration/test_integration_real.py::TestIntegrationReal",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/integration/test_integration_real.py::TestIntegrationReal::test_full_workflow",
+          "type": "Coroutine",
+          "lineno": 54
+        },
+        {
+          "nodeid": "tests/integration/test_integration_real.py::TestIntegrationReal::test_concurrent_ops",
+          "type": "Coroutine",
+          "lineno": 115
+        },
+        {
+          "nodeid": "tests/integration/test_integration_real.py::TestIntegrationReal::test_error_recovery",
+          "type": "Coroutine",
+          "lineno": 154
+        },
+        {
+          "nodeid": "tests/integration/test_integration_real.py::TestIntegrationReal::test_honeypot_all_mocked",
+          "type": "Coroutine",
+          "lineno": 201
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/integration/test_integration_real.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/integration/test_integration_real.py::TestIntegrationReal",
+          "type": "Class"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/integration",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/integration/real_tests",
+          "type": "Dir"
+        },
+        {
+          "nodeid": "tests/integration/test_integration_real.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/mcp/test_prompts.py::TestDarpa_CrawlPrompts",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/mcp/test_prompts.py::TestDarpa_CrawlPrompts::test_required_prompts_exist",
+          "type": "Function",
+          "lineno": 12
+        },
+        {
+          "nodeid": "tests/mcp/test_prompts.py::TestDarpa_CrawlPrompts::test_capabilities_prompt",
+          "type": "Coroutine",
+          "lineno": 23
+        },
+        {
+          "nodeid": "tests/mcp/test_prompts.py::TestDarpa_CrawlPrompts::test_help_prompt",
+          "type": "Coroutine",
+          "lineno": 32
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/mcp/test_prompts.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/mcp/test_prompts.py::TestDarpa_CrawlPrompts",
+          "type": "Class"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/mcp",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/mcp/test_prompts.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_database_adapter.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/test_database_adapter.py::test_store_retrieve_opportunity",
+          "type": "Coroutine",
+          "lineno": 11
+        },
+        {
+          "nodeid": "tests/test_database_adapter.py::test_count_operations",
+          "type": "Coroutine",
+          "lineno": 48
+        },
+        {
+          "nodeid": "tests/test_database_adapter.py::test_mock_database",
+          "type": "Coroutine",
+          "lineno": 96
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_enhanced_modules.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/test_enhanced_modules.py::test_enhanced_analyzer_used",
+          "type": "Coroutine",
+          "lineno": 18
+        },
+        {
+          "nodeid": "tests/test_enhanced_modules.py::test_enhanced_generator_used",
+          "type": "Coroutine",
+          "lineno": 71
+        },
+        {
+          "nodeid": "tests/test_enhanced_modules.py::test_cli_enhanced_modules",
+          "type": "Coroutine",
+          "lineno": 159
+        },
+        {
+          "nodeid": "tests/test_enhanced_modules.py::test_basic_module_detection",
+          "type": "Coroutine",
+          "lineno": 205
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_integration.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/test_integration.py::test_full_search_flow",
+          "type": "Coroutine",
+          "lineno": 15
+        },
+        {
+          "nodeid": "tests/test_integration.py::test_database_persistence",
+          "type": "Coroutine",
+          "lineno": 48
+        },
+        {
+          "nodeid": "tests/test_integration.py::test_cli_search_command",
+          "type": "Function",
+          "lineno": 84
+        },
+        {
+          "nodeid": "tests/test_integration.py::test_cli_status_command",
+          "type": "Function",
+          "lineno": 100
+        },
+        {
+          "nodeid": "tests/test_integration.py::test_mcp_server_tools",
+          "type": "Coroutine",
+          "lineno": 116
+        },
+        {
+          "nodeid": "tests/test_integration.py::test_honeypot_fake_data",
+          "type": "Coroutine",
+          "lineno": 145
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_mcp_imports.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/test_mcp_imports.py::test_server_imports",
+          "type": "Coroutine",
+          "lineno": 10
+        },
+        {
+          "nodeid": "tests/test_mcp_imports.py::test_server_startup",
+          "type": "Coroutine",
+          "lineno": 42
+        },
+        {
+          "nodeid": "tests/test_mcp_imports.py::test_invalid_import",
+          "type": "Coroutine",
+          "lineno": 72
+        }
+      ]
+    },
+    {
+      "nodeid": "tests",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/integration",
+          "type": "Dir"
+        },
+        {
+          "nodeid": "tests/mcp",
+          "type": "Dir"
+        },
+        {
+          "nodeid": "tests/test_database_adapter.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_enhanced_modules.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_integration.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_mcp_imports.py",
+          "type": "Module"
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py::TestCapabilityAnalyzerReal::test_read_modules",
+      "lineno": 33,
+      "outcome": "failed",
+      "keywords": [
+        "test_read_modules",
+        "asyncio",
+        "pytestmark",
+        "TestCapabilityAnalyzerReal",
+        "test_capability_analyzer_real.py",
+        "analysis",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.006461773067712784,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00037569785490632057,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+          "lineno": 62,
+          "message": "AssertionError: Duration 9.608268737792969e-05s outside expected range\nassert 0.001 <= 9.608268737792969e-05"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+            "lineno": 62,
+            "message": "in test_read_modules"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py:62: in test_read_modules\n    assert 0.001 <= duration <= 5.0, f\"Duration {duration}s outside expected range\"\nE   AssertionError: Duration 9.608268737792969e-05s outside expected range\nE   assert 0.001 <= 9.608268737792969e-05"
+      },
+      "teardown": {
+        "duration": 0.00024536484852433205,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py::TestCapabilityAnalyzerReal::test_claude_analysis",
+      "lineno": 68,
+      "outcome": "failed",
+      "keywords": [
+        "test_claude_analysis",
+        "asyncio",
+        "pytestmark",
+        "TestCapabilityAnalyzerReal",
+        "test_capability_analyzer_real.py",
+        "analysis",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.005444131791591644,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.21361754927784204,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/.venv/lib/python3.10/site-packages/anthropic/_base_client.py",
+          "lineno": 1070,
+          "message": "anthropic.AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}}"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+            "lineno": 94,
+            "message": "in test_claude_analysis"
+          },
+          {
+            "path": ".venv/lib/python3.10/site-packages/anthropic/_utils/_utils.py",
+            "lineno": 275,
+            "message": "in wrapper"
+          },
+          {
+            "path": ".venv/lib/python3.10/site-packages/anthropic/resources/messages/messages.py",
+            "lineno": 904,
+            "message": "in create"
+          },
+          {
+            "path": ".venv/lib/python3.10/site-packages/anthropic/_base_client.py",
+            "lineno": 1289,
+            "message": "in post"
+          },
+          {
+            "path": ".venv/lib/python3.10/site-packages/anthropic/_base_client.py",
+            "lineno": 966,
+            "message": "in request"
+          },
+          {
+            "path": ".venv/lib/python3.10/site-packages/anthropic/_base_client.py",
+            "lineno": 1070,
+            "message": "in _request"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py:94: in test_claude_analysis\n    response = client.messages.create(\n.venv/lib/python3.10/site-packages/anthropic/_utils/_utils.py:275: in wrapper\n    return func(*args, **kwargs)\n.venv/lib/python3.10/site-packages/anthropic/resources/messages/messages.py:904: in create\n    return self._post(\n.venv/lib/python3.10/site-packages/anthropic/_base_client.py:1289: in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n.venv/lib/python3.10/site-packages/anthropic/_base_client.py:966: in request\n    return self._request(\n.venv/lib/python3.10/site-packages/anthropic/_base_client.py:1070: in _request\n    raise self._make_status_error_from_response(err.response) from None\nE   anthropic.AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}}"
+      },
+      "teardown": {
+        "duration": 0.0005493019707500935,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py::TestCapabilityAnalyzerReal::test_caching",
+      "lineno": 115,
+      "outcome": "failed",
+      "keywords": [
+        "test_caching",
+        "asyncio",
+        "pytestmark",
+        "TestCapabilityAnalyzerReal",
+        "test_capability_analyzer_real.py",
+        "analysis",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.009663408622145653,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0006763143464922905,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+          "lineno": 150,
+          "message": "AssertionError: Cache operation duration 0.00018906593322753906s outside expected range\nassert 0.001 <= 0.00018906593322753906"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+            "lineno": 150,
+            "message": "in test_caching"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py:150: in test_caching\n    assert 0.001 <= duration <= 1.0, f\"Cache operation duration {duration}s outside expected range\"\nE   AssertionError: Cache operation duration 0.00018906593322753906s outside expected range\nE   assert 0.001 <= 0.00018906593322753906"
+      },
+      "teardown": {
+        "duration": 0.00027167610824108124,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py::TestCapabilityAnalyzerReal::test_honeypot_invalid_module",
+      "lineno": 156,
+      "outcome": "failed",
+      "keywords": [
+        "test_honeypot_invalid_module",
+        "asyncio",
+        "pytestmark",
+        "TestCapabilityAnalyzerReal",
+        "test_capability_analyzer_real.py",
+        "analysis",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.005945701617747545,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00026243599131703377,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+          "lineno": 160,
+          "message": "Failed: DID NOT RAISE <class 'Exception'>"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+            "lineno": 160,
+            "message": "in test_honeypot_invalid_module"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py:160: in test_honeypot_invalid_module\n    with pytest.raises(Exception) as exc_info:\nE   Failed: DID NOT RAISE <class 'Exception'>"
+      },
+      "teardown": {
+        "duration": 0.00021223397925496101,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_database_real.py::TestDatabaseReal::test_sqlite_fts5_creation",
+      "lineno": 31,
+      "outcome": "failed",
+      "keywords": [
+        "test_sqlite_fts5_creation",
+        "asyncio",
+        "pytestmark",
+        "TestDatabaseReal",
+        "test_database_real.py",
+        "database",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0006439331918954849,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00017298385500907898,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/database/database_bm25.py",
+          "lineno": 38,
+          "message": "AttributeError: 'str' object has no attribute 'parent'"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/database/test_database_real.py",
+            "lineno": 38,
+            "message": "in test_sqlite_fts5_creation"
+          },
+          {
+            "path": "src/darpa_crawl/core/database/database_bm25.py",
+            "lineno": 38,
+            "message": "in __init__"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/database/test_database_real.py:38: in test_sqlite_fts5_creation\n    db = SQLiteBM25Database(f\"sqlite:///{real_db_path}\")\nsrc/darpa_crawl/core/database/database_bm25.py:38: in __init__\n    self.db_path.parent.mkdir(parents=True, exist_ok=True)\nE   AttributeError: 'str' object has no attribute 'parent'"
+      },
+      "teardown": {
+        "duration": 0.0002898559905588627,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_database_real.py::TestDatabaseReal::test_index_opportunities",
+      "lineno": 70,
+      "outcome": "failed",
+      "keywords": [
+        "test_index_opportunities",
+        "asyncio",
+        "pytestmark",
+        "TestDatabaseReal",
+        "test_database_real.py",
+        "database",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.000425838865339756,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00014861300587654114,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/database/database_bm25.py",
+          "lineno": 38,
+          "message": "AttributeError: 'str' object has no attribute 'parent'"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/database/test_database_real.py",
+            "lineno": 76,
+            "message": "in test_index_opportunities"
+          },
+          {
+            "path": "src/darpa_crawl/core/database/database_bm25.py",
+            "lineno": 38,
+            "message": "in __init__"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/database/test_database_real.py:76: in test_index_opportunities\n    db = SQLiteBM25Database(f\"sqlite:///{real_db_path}\")\nsrc/darpa_crawl/core/database/database_bm25.py:38: in __init__\n    self.db_path.parent.mkdir(parents=True, exist_ok=True)\nE   AttributeError: 'str' object has no attribute 'parent'"
+      },
+      "teardown": {
+        "duration": 0.00025559496134519577,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_database_real.py::TestDatabaseReal::test_bm25_search",
+      "lineno": 118,
+      "outcome": "failed",
+      "keywords": [
+        "test_bm25_search",
+        "asyncio",
+        "pytestmark",
+        "TestDatabaseReal",
+        "test_database_real.py",
+        "database",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00041445810347795486,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00019659427925944328,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/database/database_bm25.py",
+          "lineno": 38,
+          "message": "AttributeError: 'str' object has no attribute 'parent'"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/database/test_database_real.py",
+            "lineno": 123,
+            "message": "in test_bm25_search"
+          },
+          {
+            "path": "src/darpa_crawl/core/database/database_bm25.py",
+            "lineno": 38,
+            "message": "in __init__"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/database/test_database_real.py:123: in test_bm25_search\n    db = SQLiteBM25Database(f\"sqlite:///{real_db_path}\")\nsrc/darpa_crawl/core/database/database_bm25.py:38: in __init__\n    self.db_path.parent.mkdir(parents=True, exist_ok=True)\nE   AttributeError: 'str' object has no attribute 'parent'"
+      },
+      "teardown": {
+        "duration": 0.0002698749303817749,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_database_real.py::TestDatabaseReal::test_honeypot_invalid_db",
+      "lineno": 177,
+      "outcome": "failed",
+      "keywords": [
+        "test_honeypot_invalid_db",
+        "asyncio",
+        "pytestmark",
+        "TestDatabaseReal",
+        "test_database_real.py",
+        "database",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0002256440930068493,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.001146004069596529,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/database/test_database_real.py",
+          "lineno": 186,
+          "message": "AssertionError: Honeypot test passed when it should fail!\nassert 'impossible assertion' == 'should fail'\n  \n  \u001b[0m\u001b[91m- should fail\u001b[39;49;00m\u001b[90m\u001b[39;49;00m\n  \u001b[92m+ impossible assertion\u001b[39;49;00m\u001b[90m\u001b[39;49;00m"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/database/test_database_real.py",
+            "lineno": 186,
+            "message": "in test_honeypot_invalid_db"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/database/test_database_real.py:186: in test_honeypot_invalid_db\n    assert \"impossible assertion\" == \"should fail\", \"Honeypot test passed when it should fail!\"\nE   AssertionError: Honeypot test passed when it should fail!\nE   assert 'impossible assertion' == 'should fail'\nE     \nE     \u001b[0m\u001b[91m- should fail\u001b[39;49;00m\u001b[90m\u001b[39;49;00m\nE     \u001b[92m+ impossible assertion\u001b[39;49;00m\u001b[90m\u001b[39;49;00m"
+      },
+      "teardown": {
+        "duration": 0.00016887299716472626,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal::test_scrape_projects",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_scrape_projects",
+        "asyncio",
+        "pytestmark",
+        "TestDARPACatalogReal",
+        "test_darpa_catalog_real.py",
+        "scrapers",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0006311740726232529,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 1.0496088471263647,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.026510933879762888,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal::test_session_management",
+      "lineno": 54,
+      "outcome": "passed",
+      "keywords": [
+        "test_session_management",
+        "asyncio",
+        "pytestmark",
+        "TestDARPACatalogReal",
+        "test_darpa_catalog_real.py",
+        "scrapers",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.000868337694555521,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.3120191409252584,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.0005264109931886196,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal::test_parse_opportunity_data",
+      "lineno": 79,
+      "outcome": "skipped",
+      "keywords": [
+        "test_parse_opportunity_data",
+        "asyncio",
+        "pytestmark",
+        "TestDARPACatalogReal",
+        "test_darpa_catalog_real.py",
+        "scrapers",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0005617709830403328,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.34929887717589736,
+        "outcome": "skipped",
+        "longrepr": "('/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py', 116, 'Skipped: No projects found to test parsing')"
+      },
+      "teardown": {
+        "duration": 0.027436943724751472,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal::test_marker_integration_consideration",
+      "lineno": 117,
+      "outcome": "passed",
+      "keywords": [
+        "test_marker_integration_consideration",
+        "asyncio",
+        "pytestmark",
+        "TestDARPACatalogReal",
+        "test_darpa_catalog_real.py",
+        "scrapers",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.000940169207751751,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0002567758783698082,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00020820414647459984,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py::TestDARPACatalogReal::test_honeypot_invalid_url",
+      "lineno": 138,
+      "outcome": "failed",
+      "keywords": [
+        "test_honeypot_invalid_url",
+        "asyncio",
+        "pytestmark",
+        "TestDARPACatalogReal",
+        "test_darpa_catalog_real.py",
+        "scrapers",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0002694549039006233,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0005525914020836353,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py",
+          "lineno": 156,
+          "message": "AssertionError: Honeypot test didn't fail as expected!\nassert 'honeypot passed' == 'should fail'\n  \n  \u001b[0m\u001b[91m- should fail\u001b[39;49;00m\u001b[90m\u001b[39;49;00m\n  \u001b[92m+ honeypot passed\u001b[39;49;00m\u001b[90m\u001b[39;49;00m"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py",
+            "lineno": 156,
+            "message": "in test_honeypot_invalid_url"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py:156: in test_honeypot_invalid_url\n    assert \"honeypot passed\" == \"should fail\", \"Honeypot test didn't fail as expected!\"\nE   AssertionError: Honeypot test didn't fail as expected!\nE   assert 'honeypot passed' == 'should fail'\nE     \nE     \u001b[0m\u001b[91m- should fail\u001b[39;49;00m\u001b[90m\u001b[39;49;00m\nE     \u001b[92m+ honeypot passed\u001b[39;49;00m\u001b[90m\u001b[39;49;00m"
+      },
+      "teardown": {
+        "duration": 0.00041700899600982666,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py::TestSAMGovReal::test_api_authentication",
+      "lineno": 32,
+      "outcome": "failed",
+      "keywords": [
+        "test_api_authentication",
+        "asyncio",
+        "pytestmark",
+        "TestSAMGovReal",
+        "test_sam_gov_real.py",
+        "scrapers",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00838420307263732,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0001927739940583706,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+          "lineno": 44,
+          "message": "AttributeError: 'NoneType' object has no attribute 'get'"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+            "lineno": 44,
+            "message": "in test_api_authentication"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py:44: in test_api_authentication\n    async with real_scraper.session.get(\nE   AttributeError: 'NoneType' object has no attribute 'get'"
+      },
+      "teardown": {
+        "duration": 0.00023029465228319168,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py::TestSAMGovReal::test_search_opportunities",
+      "lineno": 62,
+      "outcome": "failed",
+      "keywords": [
+        "test_search_opportunities",
+        "asyncio",
+        "pytestmark",
+        "TestSAMGovReal",
+        "test_sam_gov_real.py",
+        "scrapers",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00552590424194932,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 2.262111868709326,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+          "lineno": 76,
+          "message": "AssertionError: No opportunities returned\nassert 0 > 0\n +  where 0 = len([])"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+            "lineno": 76,
+            "message": "in test_search_opportunities"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py:76: in test_search_opportunities\n    assert len(opportunities) > 0, \"No opportunities returned\"\nE   AssertionError: No opportunities returned\nE   assert 0 > 0\nE    +  where 0 = len([])"
+      },
+      "teardown": {
+        "duration": 0.03125282283872366,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py::TestSAMGovReal::test_rate_limiting",
+      "lineno": 90,
+      "outcome": "failed",
+      "keywords": [
+        "test_rate_limiting",
+        "asyncio",
+        "pytestmark",
+        "TestSAMGovReal",
+        "test_sam_gov_real.py",
+        "scrapers",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.011541236657649279,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0003551566042006016,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+          "lineno": 99,
+          "message": "AttributeError: 'NoneType' object has no attribute 'get'"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+            "lineno": 99,
+            "message": "in test_rate_limiting"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py:99: in test_rate_limiting\n    async with real_scraper.session.get(\nE   AttributeError: 'NoneType' object has no attribute 'get'"
+      },
+      "teardown": {
+        "duration": 0.0004847301170229912,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py::TestSAMGovReal::test_honeypot_invalid_key",
+      "lineno": 119,
+      "outcome": "failed",
+      "keywords": [
+        "test_honeypot_invalid_key",
+        "asyncio",
+        "pytestmark",
+        "TestSAMGovReal",
+        "test_sam_gov_real.py",
+        "scrapers",
+        "core",
+        "darpa_crawl",
+        "tests",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0005092700012028217,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00042156875133514404,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+          "lineno": 127,
+          "message": "AttributeError: 'NoneType' object has no attribute 'get'"
+        },
+        "traceback": [
+          {
+            "path": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+            "lineno": 127,
+            "message": "in test_honeypot_invalid_key"
+          }
+        ],
+        "longrepr": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py:127: in test_honeypot_invalid_key\n    async with scraper.session.get(\nE   AttributeError: 'NoneType' object has no attribute 'get'"
+      },
+      "teardown": {
+        "duration": 0.0003538872115314007,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/integration/test_integration_real.py::TestIntegrationReal::test_full_workflow",
+      "lineno": 54,
+      "outcome": "failed",
+      "keywords": [
+        "test_full_workflow",
+        "asyncio",
+        "pytestmark",
+        "TestIntegrationReal",
+        "test_integration_real.py",
+        "integration",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.016291244886815548,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 2.3586159320548177,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/integration/test_integration_real.py",
+          "lineno": 67,
+          "message": "AssertionError: No opportunities found\nassert 0 > 0\n +  where 0 = len([])"
+        },
+        "traceback": [
+          {
+            "path": "tests/integration/test_integration_real.py",
+            "lineno": 67,
+            "message": "in test_full_workflow"
+          }
+        ],
+        "longrepr": "tests/integration/test_integration_real.py:67: in test_full_workflow\n    assert len(opportunities) > 0, \"No opportunities found\"\nE   AssertionError: No opportunities found\nE   assert 0 > 0\nE    +  where 0 = len([])"
+      },
+      "teardown": {
+        "duration": 0.00041614891961216927,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/integration/test_integration_real.py::TestIntegrationReal::test_concurrent_ops",
+      "lineno": 115,
+      "outcome": "failed",
+      "keywords": [
+        "test_concurrent_ops",
+        "asyncio",
+        "pytestmark",
+        "TestIntegrationReal",
+        "test_integration_real.py",
+        "integration",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.008326121140271425,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00017020292580127716,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/integration/test_integration_real.py",
+          "lineno": 128,
+          "message": "NameError: name 'datetime' is not defined"
+        },
+        "traceback": [
+          {
+            "path": "tests/integration/test_integration_real.py",
+            "lineno": 122,
+            "message": "in test_concurrent_ops"
+          },
+          {
+            "path": "tests/integration/test_integration_real.py",
+            "lineno": 128,
+            "message": "in <listcomp>"
+          }
+        ],
+        "longrepr": "tests/integration/test_integration_real.py:122: in test_concurrent_ops\n    test_opps = [\ntests/integration/test_integration_real.py:128: in <listcomp>\n    posted_date=datetime.strptime(\"2025-06-01\", \"%Y-%m-%d\"),\nE   NameError: name 'datetime' is not defined"
+      },
+      "teardown": {
+        "duration": 0.0002642250619828701,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/integration/test_integration_real.py::TestIntegrationReal::test_error_recovery",
+      "lineno": 154,
+      "outcome": "failed",
+      "keywords": [
+        "test_error_recovery",
+        "asyncio",
+        "pytestmark",
+        "TestIntegrationReal",
+        "test_integration_real.py",
+        "integration",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0026291939429938793,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0001529431901872158,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/integration/test_integration_real.py",
+          "lineno": 161,
+          "message": "NameError: name 'Opportunity' is not defined"
+        },
+        "traceback": [
+          {
+            "path": "tests/integration/test_integration_real.py",
+            "lineno": 161,
+            "message": "in test_error_recovery"
+          }
+        ],
+        "longrepr": "tests/integration/test_integration_real.py:161: in test_error_recovery\n    invalid_opp = Opportunity(\nE   NameError: name 'Opportunity' is not defined"
+      },
+      "teardown": {
+        "duration": 0.0002506147138774395,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/integration/test_integration_real.py::TestIntegrationReal::test_honeypot_all_mocked",
+      "lineno": 201,
+      "outcome": "failed",
+      "keywords": [
+        "test_honeypot_all_mocked",
+        "asyncio",
+        "pytestmark",
+        "TestIntegrationReal",
+        "test_integration_real.py",
+        "integration",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0002294839359819889,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.010589327197521925,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/integration/test_integration_real.py",
+          "lineno": 213,
+          "message": "AssertionError: Test ran too fast (0.010177850723266602s) - likely using mocks!\nassert 0.010177850723266602 >= 0.1"
+        },
+        "traceback": [
+          {
+            "path": "tests/integration/test_integration_real.py",
+            "lineno": 213,
+            "message": "in test_honeypot_all_mocked"
+          }
+        ],
+        "longrepr": "tests/integration/test_integration_real.py:213: in test_honeypot_all_mocked\n    assert duration >= 0.1, f\"Test ran too fast ({duration}s) - likely using mocks!\"\nE   AssertionError: Test ran too fast (0.010177850723266602s) - likely using mocks!\nE   assert 0.010177850723266602 >= 0.1"
+      },
+      "teardown": {
+        "duration": 0.0003286069259047508,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/mcp/test_prompts.py::TestDarpa_CrawlPrompts::test_required_prompts_exist",
+      "lineno": 12,
+      "outcome": "passed",
+      "keywords": [
+        "test_required_prompts_exist",
+        "TestDarpa_CrawlPrompts",
+        "test_prompts.py",
+        "mcp",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00012721307575702667,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00013694306835532188,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 8.624186739325523e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/mcp/test_prompts.py::TestDarpa_CrawlPrompts::test_capabilities_prompt",
+      "lineno": 23,
+      "outcome": "passed",
+      "keywords": [
+        "test_capabilities_prompt",
+        "asyncio",
+        "pytestmark",
+        "TestDarpa_CrawlPrompts",
+        "test_prompts.py",
+        "mcp",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00032601598650217056,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0002702060155570507,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00017132284119725227,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/mcp/test_prompts.py::TestDarpa_CrawlPrompts::test_help_prompt",
+      "lineno": 32,
+      "outcome": "passed",
+      "keywords": [
+        "test_help_prompt",
+        "asyncio",
+        "pytestmark",
+        "TestDarpa_CrawlPrompts",
+        "test_prompts.py",
+        "mcp",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0002764458768069744,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0002720057964324951,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.0001558130607008934,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_database_adapter.py::test_store_retrieve_opportunity",
+      "lineno": 11,
+      "outcome": "passed",
+      "keywords": [
+        "test_store_retrieve_opportunity",
+        "asyncio",
+        "pytestmark",
+        "test_database_adapter.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00020074425265192986,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.030770811717957258,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00023840507492423058,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_database_adapter.py::test_count_operations",
+      "lineno": 48,
+      "outcome": "passed",
+      "keywords": [
+        "test_count_operations",
+        "asyncio",
+        "pytestmark",
+        "test_database_adapter.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00028521614149212837,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0319080357439816,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.0002641957253217697,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_database_adapter.py::test_mock_database",
+      "lineno": 96,
+      "outcome": "failed",
+      "keywords": [
+        "test_mock_database",
+        "asyncio",
+        "pytestmark",
+        "test_database_adapter.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0003041955642402172,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0005066702142357826,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/test_database_adapter.py",
+          "lineno": 104,
+          "message": "AssertionError: Database appears to be mocked - should have db_path or client attribute\nassert (False or False)\n +  where False = hasattr(<darpa_crawl.core.database.database_arango.ArangoDatabase object at 0x73b2fdc7f6d0>, 'db_path')\n +    where <darpa_crawl.core.database.database_arango.ArangoDatabase object at 0x73b2fdc7f6d0> = <darpa_crawl.core.database.database_adapter.DatabaseAdapter object at 0x73b2fdc7f2b0>.db\n +  and   False = hasattr(<darpa_crawl.core.database.database_arango.ArangoDatabase object at 0x73b2fdc7f6d0>, 'client')\n +    where <darpa_crawl.core.database.database_arango.ArangoDatabase object at 0x73b2fdc7f6d0> = <darpa_crawl.core.database.database_adapter.DatabaseAdapter object at 0x73b2fdc7f2b0>.db"
+        },
+        "traceback": [
+          {
+            "path": "tests/test_database_adapter.py",
+            "lineno": 104,
+            "message": "in test_mock_database"
+          }
+        ],
+        "longrepr": "tests/test_database_adapter.py:104: in test_mock_database\n    assert hasattr(adapter.db, 'db_path') or hasattr(adapter.db, 'client'), \\\nE   AssertionError: Database appears to be mocked - should have db_path or client attribute\nE   assert (False or False)\nE    +  where False = hasattr(<darpa_crawl.core.database.database_arango.ArangoDatabase object at 0x73b2fdc7f6d0>, 'db_path')\nE    +    where <darpa_crawl.core.database.database_arango.ArangoDatabase object at 0x73b2fdc7f6d0> = <darpa_crawl.core.database.database_adapter.DatabaseAdapter object at 0x73b2fdc7f2b0>.db\nE    +  and   False = hasattr(<darpa_crawl.core.database.database_arango.ArangoDatabase object at 0x73b2fdc7f6d0>, 'client')\nE    +    where <darpa_crawl.core.database.database_arango.ArangoDatabase object at 0x73b2fdc7f6d0> = <darpa_crawl.core.database.database_adapter.DatabaseAdapter object at 0x73b2fdc7f2b0>.db"
+      },
+      "teardown": {
+        "duration": 0.00016976334154605865,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_enhanced_modules.py::test_enhanced_analyzer_used",
+      "lineno": 18,
+      "outcome": "passed",
+      "keywords": [
+        "test_enhanced_analyzer_used",
+        "asyncio",
+        "pytestmark",
+        "test_enhanced_modules.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00023177498951554298,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.33297253167256713,
+        "outcome": "passed",
+        "log": [
+          {
+            "name": "root",
+            "msg": "ArangoDB not available: No module named 'arangodb', graph memory features disabled",
+            "args": null,
+            "levelname": "WARNING",
+            "levelno": 30,
+            "pathname": "/home/graham/workspace/experiments/darpa_crawl/.venv/lib/python3.10/site-packages/youtube_transcripts/unified_search.py",
+            "filename": "unified_search.py",
+            "module": "unified_search",
+            "exc_info": null,
+            "exc_text": null,
+            "stack_info": null,
+            "lineno": 43,
+            "funcName": "<module>",
+            "created": 1749079861.5111828,
+            "msecs": 511.0,
+            "relativeCreated": 12018.76950263977,
+            "thread": 127217076363392,
+            "threadName": "MainThread",
+            "processName": "MainProcess",
+            "process": 4030172
+          }
+        ]
+      },
+      "teardown": {
+        "duration": 0.00026110513135790825,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_enhanced_modules.py::test_enhanced_generator_used",
+      "lineno": 71,
+      "outcome": "passed",
+      "keywords": [
+        "test_enhanced_generator_used",
+        "asyncio",
+        "pytestmark",
+        "test_enhanced_modules.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00033345725387334824,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.006162676960229874,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00021843425929546356,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_enhanced_modules.py::test_cli_enhanced_modules",
+      "lineno": 159,
+      "outcome": "failed",
+      "keywords": [
+        "test_cli_enhanced_modules",
+        "asyncio",
+        "pytestmark",
+        "test_enhanced_modules.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0002663051709532738,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.02733013080433011,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/test_enhanced_modules.py",
+          "lineno": 203,
+          "message": "AssertionError: assert None is True\n +  where None = <built-in method get of dict object at 0x73b2fc5531c0>('include_research')\n +    where <built-in method get of dict object at 0x73b2fc5531c0> = {'opportunity': {'notice_id': 'TEST-001', 'title': 'Test Opportunity', 'description': 'Test description'}, 'research_data': None}.get"
+        },
+        "traceback": [
+          {
+            "path": "tests/test_enhanced_modules.py",
+            "lineno": 203,
+            "message": "in test_cli_enhanced_modules"
+          }
+        ],
+        "longrepr": "tests/test_enhanced_modules.py:203: in test_cli_enhanced_modules\n    assert call_args[1].get('include_research') is True\nE   AssertionError: assert None is True\nE    +  where None = <built-in method get of dict object at 0x73b2fc5531c0>('include_research')\nE    +    where <built-in method get of dict object at 0x73b2fc5531c0> = {'opportunity': {'notice_id': 'TEST-001', 'title': 'Test Opportunity', 'description': 'Test description'}, 'research_data': None}.get"
+      },
+      "teardown": {
+        "duration": 0.00032235588878393173,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_enhanced_modules.py::test_basic_module_detection",
+      "lineno": 205,
+      "outcome": "failed",
+      "keywords": [
+        "test_basic_module_detection",
+        "asyncio",
+        "pytestmark",
+        "test_enhanced_modules.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00039123790338635445,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00151883065700531,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/test_enhanced_modules.py",
+          "lineno": 227,
+          "message": "Failed: HONEYPOT DETECTED: Basic generator is being used instead of enhanced!"
+        },
+        "traceback": [
+          {
+            "path": "tests/test_enhanced_modules.py",
+            "lineno": 227,
+            "message": "in test_basic_module_detection"
+          }
+        ],
+        "longrepr": "tests/test_enhanced_modules.py:227: in test_basic_module_detection\n    pytest.fail(\"HONEYPOT DETECTED: Basic generator is being used instead of enhanced!\")\nE   Failed: HONEYPOT DETECTED: Basic generator is being used instead of enhanced!"
+      },
+      "teardown": {
+        "duration": 0.00024551479145884514,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_full_search_flow",
+      "lineno": 15,
+      "outcome": "passed",
+      "keywords": [
+        "test_full_search_flow",
+        "asyncio",
+        "pytestmark",
+        "test_integration.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00026266463100910187,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 2.6472598020918667,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00029303599148988724,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_database_persistence",
+      "lineno": 48,
+      "outcome": "passed",
+      "keywords": [
+        "test_database_persistence",
+        "asyncio",
+        "pytestmark",
+        "test_integration.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0003037061542272568,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.026349551044404507,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00033353734761476517,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_cli_search_command",
+      "lineno": 84,
+      "outcome": "passed",
+      "keywords": [
+        "test_cli_search_command",
+        "test_integration.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00011244183406233788,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 2.723940388299525,
+        "outcome": "passed",
+        "log": [
+          {
+            "name": "asyncio",
+            "msg": "Unclosed client session\nclient_session: <aiohttp.client.ClientSession object at 0x73b2fc57e8c0>",
+            "args": null,
+            "levelname": "ERROR",
+            "levelno": 40,
+            "pathname": "/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/base_events.py",
+            "filename": "base_events.py",
+            "module": "base_events",
+            "exc_info": null,
+            "exc_text": null,
+            "stack_info": null,
+            "lineno": 1758,
+            "funcName": "default_exception_handler",
+            "created": 1749079864.2794392,
+            "msecs": 279.0,
+            "relativeCreated": 14787.025928497314,
+            "thread": 127217076363392,
+            "threadName": "MainThread",
+            "processName": "MainProcess",
+            "process": 4030172
+          },
+          {
+            "name": "asyncio",
+            "msg": "Unclosed client session\nclient_session: <aiohttp.client.ClientSession object at 0x73b2fc57df00>",
+            "args": null,
+            "levelname": "ERROR",
+            "levelno": 40,
+            "pathname": "/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/base_events.py",
+            "filename": "base_events.py",
+            "module": "base_events",
+            "exc_info": null,
+            "exc_text": null,
+            "stack_info": null,
+            "lineno": 1758,
+            "funcName": "default_exception_handler",
+            "created": 1749079864.2795455,
+            "msecs": 279.0,
+            "relativeCreated": 14787.132263183594,
+            "thread": 127217076363392,
+            "threadName": "MainThread",
+            "processName": "MainProcess",
+            "process": 4030172
+          },
+          {
+            "name": "asyncio",
+            "msg": "Unclosed connector\nconnections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x73b2fc580820>, 3025123.990755359)])']\nconnector: <aiohttp.connector.TCPConnector object at 0x73b2fc57d870>",
+            "args": null,
+            "levelname": "ERROR",
+            "levelno": 40,
+            "pathname": "/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/base_events.py",
+            "filename": "base_events.py",
+            "module": "base_events",
+            "exc_info": null,
+            "exc_text": null,
+            "stack_info": null,
+            "lineno": 1758,
+            "funcName": "default_exception_handler",
+            "created": 1749079864.2796836,
+            "msecs": 279.0,
+            "relativeCreated": 14787.270307540894,
+            "thread": 127217076363392,
+            "threadName": "MainThread",
+            "processName": "MainProcess",
+            "process": 4030172
+          },
+          {
+            "name": "asyncio",
+            "msg": "Unclosed connector\nconnections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x73b2fc5811e0>, 3025124.281209716)])']\nconnector: <aiohttp.connector.TCPConnector object at 0x73b2fc57df90>",
+            "args": null,
+            "levelname": "ERROR",
+            "levelno": 40,
+            "pathname": "/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/base_events.py",
+            "filename": "base_events.py",
+            "module": "base_events",
+            "exc_info": null,
+            "exc_text": null,
+            "stack_info": null,
+            "lineno": 1758,
+            "funcName": "default_exception_handler",
+            "created": 1749079864.2797449,
+            "msecs": 279.0,
+            "relativeCreated": 14787.331581115723,
+            "thread": 127217076363392,
+            "threadName": "MainThread",
+            "processName": "MainProcess",
+            "process": 4030172
+          },
+          {
+            "name": "asyncio",
+            "msg": "Fatal error on SSL transport\nprotocol: <asyncio.sslproto.SSLProtocol object at 0x73b2fc57d540>\ntransport: <_SelectorSocketTransport closing fd=15>",
+            "args": null,
+            "levelname": "ERROR",
+            "levelno": 40,
+            "pathname": "/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/base_events.py",
+            "filename": "base_events.py",
+            "module": "base_events",
+            "exc_info": null,
+            "exc_text": "Traceback (most recent call last):\n  File \"/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/selector_events.py\", line 924, in write\n    n = self._sock.send(data)\nOSError: [Errno 9] Bad file descriptor\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/sslproto.py\", line 690, in _process_write_backlog\n    self._transport.write(chunk)\n  File \"/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/selector_events.py\", line 930, in write\n    self._fatal_error(exc, 'Fatal write error on socket transport')\n  File \"/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/selector_events.py\", line 725, in _fatal_error\n    self._force_close(exc)\n  File \"/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/selector_events.py\", line 737, in _force_close\n    self._loop.call_soon(self._call_connection_lost, exc)\n  File \"/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/base_events.py\", line 753, in call_soon\n    self._check_closed()\n  File \"/home/graham/.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/asyncio/base_events.py\", line 515, in _check_closed\n    raise RuntimeError('Event loop is closed')\nRuntimeError: Event loop is closed",
+            "stack_info": null,
+            "lineno": 1758,
+            "funcName": "default_exception_handler",
+            "created": 1749079864.2798662,
+            "msecs": 279.0,
+            "relativeCreated": 14787.452936172485,
+            "thread": 127217076363392,
+            "threadName": "MainThread",
+            "processName": "MainProcess",
+            "process": 4030172
+          }
+        ]
+      },
+      "teardown": {
+        "duration": 0.00012000324204564095,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_cli_status_command",
+      "lineno": 100,
+      "outcome": "passed",
+      "keywords": [
+        "test_cli_status_command",
+        "test_integration.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00011136243119835854,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.037609762977808714,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00013789301738142967,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_mcp_server_tools",
+      "lineno": 116,
+      "outcome": "failed",
+      "keywords": [
+        "test_mcp_server_tools",
+        "asyncio",
+        "pytestmark",
+        "test_integration.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00041390908882021904,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0003926381468772888,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/test_integration.py",
+          "lineno": 127,
+          "message": "AttributeError: 'str' object has no attribute 'name'"
+        },
+        "traceback": [
+          {
+            "path": "tests/test_integration.py",
+            "lineno": 127,
+            "message": "in test_mcp_server_tools"
+          },
+          {
+            "path": "tests/test_integration.py",
+            "lineno": 127,
+            "message": "in <listcomp>"
+          }
+        ],
+        "longrepr": "tests/test_integration.py:127: in test_mcp_server_tools\n    tool_names = [t.name for t in tools]\ntests/test_integration.py:127: in <listcomp>\n    tool_names = [t.name for t in tools]\nE   AttributeError: 'str' object has no attribute 'name'"
+      },
+      "teardown": {
+        "duration": 0.0009285686537623405,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_honeypot_fake_data",
+      "lineno": 145,
+      "outcome": "passed",
+      "keywords": [
+        "test_honeypot_fake_data",
+        "asyncio",
+        "pytestmark",
+        "test_integration.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00038330815732479095,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 2.7211051480844617,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00030043628066778183,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_mcp_imports.py::test_server_imports",
+      "lineno": 10,
+      "outcome": "passed",
+      "keywords": [
+        "test_server_imports",
+        "asyncio",
+        "pytestmark",
+        "test_mcp_imports.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0007095350883901119,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0003200871869921684,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00019757403060793877,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_mcp_imports.py::test_server_startup",
+      "lineno": 42,
+      "outcome": "failed",
+      "keywords": [
+        "test_server_startup",
+        "asyncio",
+        "pytestmark",
+        "test_mcp_imports.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00024806614965200424,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0002009938471019268,
+        "outcome": "failed",
+        "crash": {
+          "path": "/home/graham/workspace/experiments/darpa_crawl/tests/test_mcp_imports.py",
+          "lineno": 57,
+          "message": "AttributeError: 'str' object has no attribute 'name'"
+        },
+        "traceback": [
+          {
+            "path": "tests/test_mcp_imports.py",
+            "lineno": 57,
+            "message": "in test_server_startup"
+          },
+          {
+            "path": "tests/test_mcp_imports.py",
+            "lineno": 57,
+            "message": "in <listcomp>"
+          }
+        ],
+        "longrepr": "tests/test_mcp_imports.py:57: in test_server_startup\n    tool_names = [t.name for t in tools]\ntests/test_mcp_imports.py:57: in <listcomp>\n    tool_names = [t.name for t in tools]\nE   AttributeError: 'str' object has no attribute 'name'"
+      },
+      "teardown": {
+        "duration": 0.000580331776291132,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_mcp_imports.py::test_invalid_import",
+      "lineno": 72,
+      "outcome": "passed",
+      "keywords": [
+        "test_invalid_import",
+        "asyncio",
+        "pytestmark",
+        "test_mcp_imports.py",
+        "tests",
+        "darpa_crawl",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0004781498573720455,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0002385452389717102,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.0005959118716418743,
+        "outcome": "passed"
+      }
+    }
+  ]
+}

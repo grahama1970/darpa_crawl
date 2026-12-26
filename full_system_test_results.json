@@ -1,0 +1,40 @@
+{
+  "timestamp": "2025-06-07T18:19:43.756662",
+  "tests": {
+    "sam_gov_scraper": {
+      "status": "ERROR",
+      "error": "Invalid variable type: value should be str, int or float, got None of type <class 'NoneType'>"
+    },
+    "rss_feed": {
+      "status": "SUCCESS",
+      "entries_found": 10,
+      "sample_titles": [
+        "PROSE: Industry Day",
+        "POWER (Phase 2)",
+        "Office-wide BAA: DSO"
+      ]
+    },
+    "database": {
+      "status": "SUCCESS",
+      "features": [
+        "SQLite FTS5",
+        "BM25 scoring"
+      ],
+      "test_inserts": 2,
+      "search_results": 1
+    },
+    "alignment_calculation": {
+      "status": "SUCCESS",
+      "test_opportunity": "AI-Assisted Software Verification",
+      "matching_keywords": [
+        "autonomous",
+        "AI",
+        "verification",
+        "natural language",
+        "machine learning"
+      ],
+      "alignment_score": 0.83,
+      "rl_score": 0.8
+    }
+  }
+}

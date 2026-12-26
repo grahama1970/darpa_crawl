@@ -1,0 +1,45 @@
+{
+  "timestamp": "2025-06-02T14:46:26.148309",
+  "tests": {
+    "sam_gov_scraper": {
+      "status": "SUCCESS",
+      "opportunities_found": 10,
+      "sample_titles": [
+        "ERIS Special Topic Area \u2013 Ag x BTO",
+        "Expedited Research Implementation Series (ERIS)",
+        "Rads To Watts Proposers Day"
+      ]
+    },
+    "rss_feed": {
+      "status": "SUCCESS",
+      "entries_found": 10,
+      "sample_titles": [
+        "Rads to Watts: Proposers Day",
+        "RFI: Advanced Disease Outbreak Simulation Capabilities",
+        "Rads to Watts"
+      ]
+    },
+    "database": {
+      "status": "SUCCESS",
+      "features": [
+        "SQLite FTS5",
+        "BM25 scoring"
+      ],
+      "test_inserts": 2,
+      "search_results": 1
+    },
+    "alignment_calculation": {
+      "status": "SUCCESS",
+      "test_opportunity": "AI-Assisted Software Verification",
+      "matching_keywords": [
+        "autonomous",
+        "natural language",
+        "verification",
+        "AI",
+        "machine learning"
+      ],
+      "alignment_score": 0.83,
+      "rl_score": 0.8
+    }
+  }
+}

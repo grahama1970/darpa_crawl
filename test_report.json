@@ -1,0 +1,467 @@
+{
+  "created": 1749330640.34829,
+  "duration": 1.914733648300171,
+  "exitcode": 2,
+  "root": "/home/graham/workspace/experiments/darpa_crawl",
+  "environment": {},
+  "summary": {
+    "total": 0,
+    "collected": 7
+  },
+  "collectors": [
+    {
+      "nodeid": "",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests",
+          "type": "Package"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/cli",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/analysis/test_capability_analyzer_real.py:13: in <module>\n    from darpa_crawl.core.analysis.granger_capability_analyzer_enhanced import EnhancedGrangerCapabilityAnalyzer\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/analysis",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/analysis/test_capability_analyzer_real.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_database_adapter.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/database/test_database_adapter.py:9: in <module>\n    from darpa_crawl.core.database.database_adapter import DatabaseAdapter\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_database_real.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/database/test_database_real.py:15: in <module>\n    from darpa_crawl.core.database import DatabaseManager\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_db_backends.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/database/test_db_backends.py:7: in <module>\n    from darpa_crawl.core.database.database_factory import get_database, _detect_granger_environment\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_db_direct.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": "ImportError while importing test module '/home/graham/workspace/experiments/darpa_crawl/tests/darpa_crawl/core/database/test_db_direct.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n.venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/database/test_db_direct.py:18: in <module>\n    spec.loader.exec_module(db_factory)\n<frozen importlib._bootstrap_external>:883: in exec_module\n    ???\n<frozen importlib._bootstrap>:241: in _call_with_frames_removed\n    ???\nsrc/darpa_crawl/core/database/database_factory.py:22: in <module>\n    from .database import DatabaseManager  # Original SQLAlchemy implementation\nE   ImportError: attempted relative import with no known parent package"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database/test_simple_db.py",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/database",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_database_adapter.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_database_real.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_db_backends.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_db_direct.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/database/test_simple_db.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/proposals",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/scrapers/test_darpa_catalog.py:4: in <module>\n    from bs4 import BeautifulSoup\n.venv/lib/python3.10/site-packages/bs4/__init__.py:62: in <module>\n    from .builder import (\n.venv/lib/python3.10/site-packages/bs4/builder/__init__.py:846: in <module>\n    from . import _htmlparser # noqa: E402\nE     File \"/home/graham/workspace/experiments/darpa_crawl/.venv/lib/python3.10/site-packages/bs4/builder/_htmlparser.py\", line 17\nE       from __future__ import annotations\nE       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   SyntaxError: from __future__ imports must occur at the beginning of the file"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py:12: in <module>\n    from bs4 import BeautifulSoup\n.venv/lib/python3.10/site-packages/bs4/__init__.py:62: in <module>\n    from .builder import (\n.venv/lib/python3.10/site-packages/bs4/builder/__init__.py:846: in <module>\n    from . import _htmlparser # noqa: E402\nE     File \"/home/graham/workspace/experiments/darpa_crawl/.venv/lib/python3.10/site-packages/bs4/builder/_htmlparser.py\", line 17\nE       from __future__ import annotations\nE       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   SyntaxError: from __future__ imports must occur at the beginning of the file"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_correct_url.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/scrapers/test_darpa_correct_url.py:4: in <module>\n    from bs4 import BeautifulSoup\n.venv/lib/python3.10/site-packages/bs4/__init__.py:62: in <module>\n    from .builder import (\n.venv/lib/python3.10/site-packages/bs4/builder/__init__.py:846: in <module>\n    from . import _htmlparser # noqa: E402\nE     File \"/home/graham/workspace/experiments/darpa_crawl/.venv/lib/python3.10/site-packages/bs4/builder/_htmlparser.py\", line 17\nE       from __future__ import annotations\nE       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   SyntaxError: from __future__ imports must occur at the beginning of the file"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_rss.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_rss.py::test_darpa_rss",
+          "type": "Coroutine",
+          "lineno": 9
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_specific_search.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_specific_search.py::test_darpa_search",
+          "type": "Coroutine",
+          "lineno": 11
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_direct_darpa_scrape.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/scrapers/test_direct_darpa_scrape.py:7: in <module>\n    from bs4 import BeautifulSoup\n.venv/lib/python3.10/site-packages/bs4/__init__.py:62: in <module>\n    from .builder import (\n.venv/lib/python3.10/site-packages/bs4/builder/__init__.py:846: in <module>\n    from . import _htmlparser # noqa: E402\nE     File \"/home/graham/workspace/experiments/darpa_crawl/.venv/lib/python3.10/site-packages/bs4/builder/_htmlparser.py\", line 17\nE       from __future__ import annotations\nE       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   SyntaxError: from __future__ imports must occur at the beginning of the file"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_api.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_api.py::test_sam_gov_api",
+          "type": "Coroutine",
+          "lineno": 9
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/scrapers/test_sam_gov_real.py:12: in <module>\n    from darpa_crawl.core.scrapers.sam_gov import SAMGovScraper\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/scrapers",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_catalog_real.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_correct_url.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_rss.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_darpa_specific_search.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_direct_darpa_scrape.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_api.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers/test_sam_gov_real.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core/test_enhanced_modules.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/darpa_crawl/core/test_enhanced_modules.py:14: in <module>\n    from darpa_crawl.core.polling_system import DARPAPollingSystem\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/darpa_crawl/core",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/core/analysis",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/database",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/proposals",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/scrapers",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core/test_enhanced_modules.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/darpa_crawl/mcp",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/darpa_crawl",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl/cli",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/core",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/darpa_crawl/mcp",
+          "type": "Package"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/integration/real_tests",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/integration/test_arangodb_integration.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:177: in exec_module\n    source_stat, co = _rewrite_test(fn, self.config)\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:357: in _rewrite_test\n    tree = ast.parse(source, filename=strfn)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/ast.py:50: in parse\n    return compile(source, filename, mode, flags,\nE     File \"/home/graham/workspace/experiments/darpa_crawl/tests/integration/test_arangodb_integration.py\", line 29\nE       print(f\"GRANGER_MODE env: {os.getenv(\\\"GRANGER_MODE\\\", \\\"not set\\\")}\")\nE                                                                            ^\nE   SyntaxError: f-string expression part cannot include a backslash"
+    },
+    {
+      "nodeid": "tests/integration/test_darpa_crawl_simulation.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:177: in exec_module\n    source_stat, co = _rewrite_test(fn, self.config)\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:357: in _rewrite_test\n    tree = ast.parse(source, filename=strfn)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/ast.py:50: in parse\n    return compile(source, filename, mode, flags,\nE     File \"/home/graham/workspace/experiments/darpa_crawl/tests/integration/test_darpa_crawl_simulation.py\", line 168\nE       cursor.execute('''\nE                      ^\nE   SyntaxError: unterminated triple-quoted string literal (detected at line 211)"
+    },
+    {
+      "nodeid": "tests/integration/test_final_integration.py",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/integration/test_full_system.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/integration/test_full_system.py::test_core_functionality",
+          "type": "Coroutine",
+          "lineno": 14
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/integration/test_integration.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/integration/test_integration.py:11: in <module>\n    from darpa_crawl.core.darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/integration/test_integration_real.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/integration/test_integration_real.py:14: in <module>\n    from darpa_crawl.core.database.database_factory import get_database\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/integration/test_reporter_integration.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/integration/test_reporter_integration.py:13: in <module>\n    from darpa_crawl.core.test_reporter import TestReporter as LocalReporter\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/integration",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/integration/real_tests",
+          "type": "Dir"
+        },
+        {
+          "nodeid": "tests/integration/test_arangodb_integration.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/integration/test_darpa_crawl_simulation.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/integration/test_final_integration.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/integration/test_full_system.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/integration/test_integration.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/integration/test_integration_real.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/integration/test_reporter_integration.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/mcp/test_mcp_imports.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/mcp/test_mcp_imports.py:8: in <module>\n    from darpa_crawl.mcp.server import mcp, db_adapter\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/mcp/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/mcp/test_prompts.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/mcp/test_prompts.py:7: in <module>\n    from darpa_crawl.mcp.darpa_crawl_prompts import register_all_prompts\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/mcp/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/mcp",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/mcp/test_mcp_imports.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/mcp/test_prompts.py",
+          "type": "Module"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_basic_functionality.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/test_basic_functionality.py::test_imports",
+          "type": "Function",
+          "lineno": 10
+        },
+        {
+          "nodeid": "tests/test_basic_functionality.py::test_database",
+          "type": "Function",
+          "lineno": 39
+        },
+        {
+          "nodeid": "tests/test_basic_functionality.py::test_scraper_structure",
+          "type": "Function",
+          "lineno": 57
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_honeypot.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/test_honeypot.py:9: in <module>\n    from darpa_crawl.core.database.database_factory import get_database\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/test_integration.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/test_integration.py:10: in <module>\n    from darpa_crawl.core.darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/test_minimal.py",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests/test_real_functionality.py",
+      "outcome": "failed",
+      "result": [],
+      "longrepr": ".venv/lib/python3.10/site-packages/_pytest/python.py:497: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.10/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../.local/share/uv/python/cpython-3.10.11-linux-x86_64-gnu/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1050: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1027: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:688: in _load_unlocked\n    ???\n.venv/lib/python3.10/site-packages/_pytest/assertion/rewrite.py:186: in exec_module\n    exec(co, module.__dict__)\ntests/test_real_functionality.py:10: in <module>\n    from darpa_crawl.core.scrapers.darpa_catalog import DARPACatalogScraper\nsrc/darpa_crawl/core/__init__.py:9: in <module>\n    from .darpa_module import DARPACrawlModule\nsrc/darpa_crawl/core/darpa_module.py:16: in <module>\n    from .scrapers.sam_gov import SAMGovScraper\nE     File \"/home/graham/workspace/experiments/darpa_crawl/src/darpa_crawl/core/scrapers/__init__.py\", line 3\nE       Description: Package initialization and exports\nE                            ^^^^^^^^^^^^^^\nE   SyntaxError: invalid syntax"
+    },
+    {
+      "nodeid": "tests/test_simple.py",
+      "outcome": "passed",
+      "result": []
+    },
+    {
+      "nodeid": "tests",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/darpa_crawl",
+          "type": "Package"
+        },
+        {
+          "nodeid": "tests/integration",
+          "type": "Dir"
+        },
+        {
+          "nodeid": "tests/mcp",
+          "type": "Dir"
+        },
+        {
+          "nodeid": "tests/test_basic_functionality.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_honeypot.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_integration.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_minimal.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_real_functionality.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_simple.py",
+          "type": "Module"
+        }
+      ]
+    }
+  ],
+  "tests": []
+}
